@@ -3,3 +3,5 @@ This application is a web application that hosts 3 tools: the Activage Ontology 
 **Activage Ontology Explorer**
 
 The Activage Ontology Explorer provides a user-friendly interface for visualising the [Activage Ontologies](http://srvgal106.deri.ie:8013/ontology/). Specifically, it loads the  Activage Core Ontology, which loads all the other ontologies needed by the Activage ecosystem. Detailed information about these ontologies can be found in the following link: http://srvgal106.deri.ie:8013/aha/#ACTIVAGECOREOntology. 
+
+All the classes are visualised using an interactive entity-relation diagram. The use can navigate through the diagram using pan and zoom, and on entity selection, more information regarding the selected entity are displayed in a dedicated panel.
