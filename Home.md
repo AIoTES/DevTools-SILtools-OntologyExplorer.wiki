@@ -2,6 +2,22 @@ This application is a web application that hosts 3 tools: the Activage Ontology 
 
 **Activage Ontology Explorer**
 
-The Activage Ontology Explorer provides a user-friendly interface for visualising the [Activage Ontologies](http://srvgal106.deri.ie:8013/ontology/). Specifically, it loads the  Activage Core Ontology, which loads all the other ontologies needed by the Activage ecosystem. Detailed information about these ontologies can be found in the following link: http://srvgal106.deri.ie:8013/aha/#ACTIVAGECOREOntology. 
+The Activage Ontology Explorer provides an interface for visualising the [Activage Ontologies](http://srvgal106.deri.ie:8013/ontology/). Specifically, it loads the  Activage Core Ontology, which loads all the other ontologies needed by the Activage ecosystem. Detailed information about these ontologies can be found in the following link: http://srvgal106.deri.ie:8013/aha/#ACTIVAGECOREOntology. 
 
-All the classes are visualised using an interactive entity-relation diagram. The use can navigate through the diagram using pan and zoom, and on entity selection, more information regarding the selected entity are displayed in a dedicated panel.
+All the classes are visualised using an interactive entity-relation diagram. The user can navigate through the diagram using pan and zoom, and on entity selection, more information regarding the selected entity are displayed in a dedicated panel. The implementation of the graph was based on the [D3 Javascript library](https://d3js.org/). Moreover, it provides a user-friendly way for the user to navigate through the properties (datatype - object- annotation) and the instances of the ontologies
+
+**Device Semantics Editor**
+
+The Device Semantics Editor is a tool that enables the specification or modification of semantics related to the devices. It supports the extension of the device classes by adding new subclasses, the definition of restrictions for these new device classes and the creation of properties related to them. Any modification made is saved on the ontology instance loaded by the application, which can be exported by the user at anytime.
+
+
+**Service Semantics Editor**
+
+The Service Semantics Editor is a tool that supports more or less the same functionalities with the Device Semantics Editor. Its main difference is that it targets semantic information related to services. That means that the user is able to add or modify semantic information related to service classes/properties.
+
+
+**How to deploy it**
+* Use an operating system with Java 7
+* Download and install the following Liferay Portal version: liferay-portal-tomcat-6.1
+* Download Liferay SDK and the provided source code. Import the project and create the corresponding WAR file
+* Copy the created WAR file in the deploy folder of Liferay Portal and initialise the Tomcat
