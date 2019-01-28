@@ -1,4 +1,5 @@
 This application is a web application that hosts 3 tools: the Activage Ontology Explorer, the Device Semantics Editor and the Service Semantics Editor. It is a portal that was created using [Liferay 6.1](https://www.liferay.com/). The back-end of the application is implemented in Java and for the manipulation of the Activage ontologies it utilises [Apache Jena](https://jena.apache.org/). For the user interface the application uses [JSF](https://en.wikipedia.org/wiki/JavaServer_Faces) + [Primefaces](https://www.primefaces.org/) + JavaScript.
 
 **Activage Ontology Explorer**
+
 The Activage Ontology Explorer provides a user-friendly interface for visualising the [Activage Ontologies](http://srvgal106.deri.ie:8013/ontology/). Specifically, it loads the  Activage Core Ontology, which loads all the other ontologies needed by the Activage ecosystem. Detailed information about these ontologies can be found in the following link: http://srvgal106.deri.ie:8013/aha/#ACTIVAGECOREOntology. 
