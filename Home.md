@@ -23,4 +23,5 @@ The Service Semantics Editor is a tool that supports more or less the same funct
 * Copy the created WAR file in the deploy folder of Liferay Portal and initialise the Tomcat
 
 **Docker image use**
+
 You can use this application by running the corresponding docker image available on the [Activage Docker Registry](https://docker-registry-activage.satrd.es/). You can run it using the following command: **docker run -p 8080:8080 docker-activage.satrd.es/ont-explorer_dev-semantic_serv-semantics:0.1.0-1st_open_call** (after first you have logged in). The application will be available at the following URL: [http://localhost:8080/web/activage/menu](http://localhost:8080/web/activage/menu). In case you use a Windows machine, replace *localhost* with *192.168.99.100*. 
