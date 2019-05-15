@@ -2,7 +2,7 @@ This application is a web application that hosts 3 tools: the Activage Ontology 
 
 **Activage Ontology Explorer**
 
-The Activage Ontology Explorer provides an interface for visualising the [Activage Ontologies](http://srvgal106.deri.ie:8013/ontology/). Specifically, it loads the  Activage Core Ontology, which loads all the other ontologies needed by the Activage ecosystem. Detailed information about these ontologies can be found in the following link: http://srvgal106.deri.ie:8013/aha/#ACTIVAGECOREOntology. 
+The Activage Ontology Explorer provides an interface for visualising the [Activage Ontologies](http://srvgal106.deri.ie:8013/ontology/). Specifically, it loads the following ontologies: Activage Core Ontology, AHA Ontology, Big IoT Ontology, Fiesta IoT Ontologies, GoIoTP Ontologies and HL7 Ontology. Detailed information about these ontologies can be found in the following link: http://data-pack.activageproject.eu/. 
 
 All the classes are visualised using an interactive entity-relation diagram. The user can navigate through the diagram using pan and zoom, and on entity selection, more information regarding the selected entity are displayed in a dedicated panel. The implementation of the graph was based on the [D3 Javascript library](https://d3js.org/). Moreover, it provides a user-friendly way for the user to navigate through the properties (datatype - object- annotation) and the instances of the ontologies
 
