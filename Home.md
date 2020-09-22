@@ -25,3 +25,5 @@ The Service Semantics Editor is a tool that supports more or less the same funct
 **Docker image use**
 
 You can use this application by running the corresponding docker image available on the [Activage Docker Registry](https://docker-registry-activage.satrd.es/). You can run it using the following command: **docker run -p 8080:8080 docker-activage.satrd.es/ont-explorer_dev-semantic_serv-semantics:0.2.0** (after first you have logged in). The application will be available at the following URL: [http://localhost:8080/web/activage/menu](http://localhost:8080/web/activage/menu). In case you use a Windows machine, replace *localhost* with *192.168.99.100*. 
+
+Further instructions about deploying the tools through Docker can be found at the following link: https://git.activageproject.eu/Deployment/DT-AIOTES_docker/src/master/Ontology%20Explorer-Device%20Semantics%20Editor%20-%20%20Service%20Semantics%20Editor
